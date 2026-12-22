@@ -24,3 +24,7 @@ python attendance_scanner.py
 ```
 
 Put `EMAIL_USER` and `EMAIL_PASS` in a `.env` file. For Gmail, use an app password, and never commit the file.
+
+## License
+
+[MIT + NO CLAUDE (MITNC-1.0)](LICENSE). It excludes Anthropic, PBC, so it is not an OSI-approved open source license.
